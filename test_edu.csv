@@ -1,0 +1,4 @@
+Student_ID,Age,Gender,Academic_Level,Country,Avg_Daily_Usage_Hours,Most_Used_Platform,Sleep_Hours_Per_Night,Mental_Health_Score,Relationship_Status,Conflicts_Over_Social_Media,Addicted_Score
+3,20,Female,Undergraduate,USA,6.0,TikTok,5.0,5,Complicated,4,9
+4,18,Male,High School,UK,3.0,YouTube,7.0,7,Single,1,4
+7,23,Male,Graduate,Germany,1.5,LinkedIn,8.0,9,Single,0,2
